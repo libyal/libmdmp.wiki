@@ -1,6 +1,6 @@
 libmdmp is a library to access the Windows Minidump (MDPM) format.
 
-**Note that this project currently only focuses on the analysis of the format.**
+Note that this project currently only focuses on the analysis of the format.
 
 Project information:
 * Status: experimental
@@ -8,5 +8,5 @@ Project information:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libmdmp/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSUl9PX3Rxd0lqWEE/)
+* [Downloads](https://github.com/libyal/libmdmp/releases)
 
